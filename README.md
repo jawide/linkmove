@@ -3,9 +3,8 @@
 **Move a folder to another location and leave a working link at the old path.**
 
 An agent skill for Claude Code, Cursor, Codex, Copilot and other agents that
-support the [Agent Skills](https://skills.sh) format. Inspired by the Windows
-GUI tool [`linkmove-rs-nwg`](https://github.com/jawide/linkmove-rs-nwg) and
-faithful to its three steps: **copy → delete → create a directory link**.
+support the [Agent Skills](https://skills.sh) format. It follows three steps:
+**copy → delete → create a directory link**.
 
 On Windows the link is an NTFS **junction** (`mklink /J`), which needs no
 administrator rights; NTFS has no true directory hard links. On macOS/Linux the

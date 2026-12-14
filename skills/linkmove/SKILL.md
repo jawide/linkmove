@@ -5,9 +5,9 @@ description: Move a directory to a new location and leave a working directory li
 
 # linkmove
 
-Move a folder and leave a link behind, mirroring the `linkmove-rs-nwg` Windows utility: **copy → verify → move the original aside → place the copy → create a directory link → recycle the old copy**.
+Move a folder and leave a link behind: **copy → verify → move the original aside → place the copy → create a directory link → recycle the old copy**.
 
-A true *hard link* cannot point at a directory on NTFS or ext4. On Windows this skill creates an NTFS **junction** (`mklink /J`) — the same thing the original tool calls a "链接" — which needs no administrator rights. On macOS/Linux it creates a symlink.
+A true *hard link* cannot point at a directory on NTFS or ext4. On Windows this skill creates an NTFS **junction** (`mklink /J`), which needs no administrator rights. On macOS/Linux it creates a symlink.
 
 ## Before running
 

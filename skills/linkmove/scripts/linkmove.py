@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """linkmove - move a directory and leave a directory link behind.
 
-Mirrors the linkmove-rs-nwg Windows utility:
+The operation:
 
     copy -> verify -> move the original aside -> place the copy
          -> create a directory link -> recycle the old copy
