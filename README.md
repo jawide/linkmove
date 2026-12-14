@@ -1,5 +1,7 @@
 # linkmove
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 **Move a folder to another location and leave a working link at the old path.**
 
 An agent skill for Claude Code, Cursor, Codex, Copilot and other agents that
